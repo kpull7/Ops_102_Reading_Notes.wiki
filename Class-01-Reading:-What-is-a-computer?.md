@@ -14,3 +14,7 @@
 
 1. How were investigators able to trace the chips back to the source?
     * Source was found by following Supermicro's supply chain in reverse.
+
+
+## Things I want to know more about
+    * 
