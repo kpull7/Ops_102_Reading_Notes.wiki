@@ -1,5 +1,3 @@
-    # The Big Hack reading
-
 1. How is a hardware hack different than a software hack?
     * A hardware hack is when a hacker manipulates physical components of a system during or post production. Software hacking seems to manipulate the application or applications the system uses.
 
