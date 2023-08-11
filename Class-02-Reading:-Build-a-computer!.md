@@ -1,3 +1,6 @@
+This topic is important because understanding how all the pieces of a computer come together creates a better understanding of what a computer needs to function.
+
+
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
    For basic working tasks, a pc would only need 4 cores based on the reading labeling quad as the lowest count. Assuming the user only needs to do basic tasks, higher speed would be a better choice in CPU. As workload for a pc changes to more demanding applications, is when a higher core count would be more necessary.
 
