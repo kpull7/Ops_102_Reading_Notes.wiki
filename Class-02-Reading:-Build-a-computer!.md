@@ -27,3 +27,6 @@ This topic is important because understanding how all the pieces of a computer c
     GPU: If you're going to be looking at pretty pictures or playing video games, a stronger GPU that can handle that is gonna be necessary.
 
     Storage Drive: Like any physical storage (garage, shed, closet) space, how much space do you need, how organized/efficient do you want the space to be, all versus how much can I or do I wanna spend.
+
+
+## Things I want to know more about
