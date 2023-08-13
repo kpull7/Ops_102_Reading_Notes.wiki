@@ -10,6 +10,6 @@ It is necessary to become more familiar with the new operating system that will 
     * The graphical display of the GNOME desktop environment. A home screen you launch all your applications from
 
 1. How do I install software from the command line?
-    * On command line use "apt-get".
+    * On command line use "sudo apt-get install <packagename".
 
     ## Things I want to know more about
