@@ -11,5 +11,6 @@ It is necessary to become more familiar with the new operating system that will 
 
 1. How do I install software from the command line?
     * On command line use "sudo apt-get install <packagename".
+https://www.wikihow.com/Install-Software-in-Ubuntu
 
     ## Things I want to know more about
