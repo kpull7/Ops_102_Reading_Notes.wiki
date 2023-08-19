@@ -29,6 +29,7 @@ this is because renaming is commanded like movement.
     Relative paths' end point is all dependent on current working directory. Absolute paths, have the same effect no matter where you are in directories. "/" refers to the root directory, when used in a command. any path that starts with "/" is an absolute path. "~" refers to the home directory, when using this at the start of a path it is an absolute path.
 
 1. Explain what Linux is, using anything except English.
+
     Linux は Unix から派生したオープンソース オペレーティング システムです.
 
 ## Things I want to know more about
