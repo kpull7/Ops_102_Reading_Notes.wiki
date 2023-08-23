@@ -37,3 +37,5 @@ This topic is important because Routers are a key component to the networking at
 1. Does the WRT54GL model still get updates from Linksys?
 
     As of the time of the article Yes the model does, but from the looks of things only for minor fixes from manufacturing. As of now now new updates are seen on the linksys site product page.
+
+## Things I want to know more about
