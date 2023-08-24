@@ -1,4 +1,4 @@
-    Knowing how computers connect to each other is important in cyber security. Following specific protocols is important to securing a network and also outlines where a networks vulnerabilities are. The specific protocols in this section is also important to setting up a home network ready for remote access.
+Knowing how computers connect to each other is important in cyber security. Following specific protocols is important to securing a network and also outlines where a networks vulnerabilities are. The specific protocols in this section is also important to setting up a home network ready for remote access.
 
 
 1. What is the Secure Shell (SSH) Protocol?
