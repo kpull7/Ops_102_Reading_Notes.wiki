@@ -20,3 +20,9 @@ The OS is a main component to a working computer system. When virtualizing a com
 1. How do you mount an ISO file?
 
     An ISO file is mounted by using a disk emulator to open the ISO file then assigning a drive letter for the file to represent. By doing this you are tricking your computer into thinking the ISO file is a real disk.
+
+
+
+## Things I want to know more about
+
+Terminal Commands for ISO creation, writing, mounting, etc.
