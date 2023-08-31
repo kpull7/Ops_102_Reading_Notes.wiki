@@ -1,4 +1,6 @@
-    Command Prompt and other applications like it are useful tools in navigating and maintaining an entire computers system and its connected network.
+[Command Prompt: What it is and how to use it](https://www.lifewire.com/command-prompt-2625840)
+
+Command Prompt and other applications like it are useful tools in navigating and maintaining an entire computers system and its connected network.
 
 
 1. **What is the Command Prompt?**
